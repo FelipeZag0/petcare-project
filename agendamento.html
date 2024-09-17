@@ -1,57 +1,79 @@
 <!DOCTYPE html>
 <html lang="pt-br">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Agendamento</title>
+    <title>PetShop Zago - Agendamento</title>
     <link rel="stylesheet" href="css/styles.css">
 </head>
+
 <body>
+    <!-- Cabeçalho da página -->
     <header>
         <div class="container">
-            <h1>PetShop</h1>
+            <!-- Título da página -->
+            <h1>PetShop Zago</h1>
+            
+            <!-- Menu de navegação -->
             <nav>
                 <ul>
+                    <!-- Links para diferentes páginas do site -->
                     <li><a href="index.html">Início</a></li>
                     <li><a href="produtos.html">Produtos</a></li>
-                    <li><a href="servicos.html">Serviços</a></li>
-                    <li><a href="cadastro-cliente.html">Cadastro</a></li>
-                    <li><a href="login.html">Login</a></li>
+                    <li><a href="carrinho.html">Carrinho</a></li>
+                    <li><a href="entrar.html">Entrar</a></li>
                 </ul>
             </nav>
         </div>
     </header>
 
+    <!-- Conteúdo principal da página -->
     <main>
-        <h2>Agendamento de Serviço</h2>
-        <form action="#" method="post">
-            <label for="cliente">Cliente:</label>
+        <!-- Título da seção de agendamento -->
+        <h2>Agendar Serviço</h2>
+        
+        <!-- Formulário de agendamento -->
+        <form id="agendamento-form">
+            <!-- Campo para o nome do cliente -->
+            <label for="cliente">Nome do Cliente:</label>
             <input type="text" id="cliente" name="cliente" required>
-            
-            <label for="pet">Pet:</label>
+
+            <!-- Campo para o nome do pet -->
+            <label for="pet">Nome do Pet:</label>
             <input type="text" id="pet" name="pet" required>
-            
+
+            <!-- Campo para a data do agendamento -->
             <label for="data">Data:</label>
             <input type="date" id="data" name="data" required>
-            
+
+            <!-- Campo para a hora do agendamento -->
             <label for="hora">Hora:</label>
             <input type="time" id="hora" name="hora" required>
-            
-            <label for="servico">Serviço:</label>
-            <select id="servico" name="servico" required>
-                <option value="servico1">Serviço 1</option>
-                <option value="servico2">Serviço 2</option>
-                <!-- Mais serviços -->
-            </select>
-            
-            <button type="submit">Agendar</button>
+
+            <!-- Botão para submeter o formulário -->
+            <button type="submit" id="finalizar-agendamento">Agendar</button>
         </form>
     </main>
 
     <footer>
-        <div class="container">
-            <p>&copy; 2024 PetShop. Todos os direitos reservados.</p>
+        <div class="links-nav">
+            <a href="cadastro.html">Cadastre-se</a>
+            <a href="produtos.html">Nossos produtos</a>
+            <a href="sobre.html">Sobre nós</a>
         </div>
+
+        <div class="contato">
+            <p>E-mail: petshopzago@email.com</p>
+            <p>Telefone: (00) 99999-9999</p>
+        </div>
+        <br>
+        <!-- Informações de copyright e desenvolvedor -->
+        <p>&copy; 2024 PetShop. Desenvolvido por Felipe Zago.</p>
     </footer>
+
+    <!-- Link para o arquivo JavaScript que controla a lógica do agendamento -->
+    <script src="js/agendamento.js"></script>
 </body>
+
 </html>
