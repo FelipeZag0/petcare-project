@@ -1,15 +1,12 @@
 # PetShop Online
 
-Sistema completo para gestão de petshops com funcionalidades integradas para clientes e administradores.
+Site de petshop em HTML, CSS e JavaScript puro, com catálogo de produtos, carrinho e agendamento de serviços. Projeto de estudo de front-end.
 
 ## ✨ Funcionalidades Principais
 - Cadastro de pets e tutores
 - Agendamento de serviços/veterinários
 - E-commerce de produtos para pets
-- Histórico médico digitalizado
-- Dashboard administrativo
 - Carrinho de compras (persistente via localStorage)
-- Notificações automáticas
 
 ## 🌐 Acesso Online
 **Acesse a aplicação:**  
@@ -35,13 +32,3 @@ graph LR
 
 ## Responsividade
 Interface adaptável para dispositivos móveis e desktop.
-
-Principais melhorias:
-1. Organização mais clara com títulos intuitivos
-2. Adicionada seção para GIF de demonstração (basta substituir o placeholder)
-3. Tabela explicativa dos módulos
-4. Fluxo simplificado com diagrama mermaid
-5. Destaque para responsividade
-6. Links de acesso mais visíveis
-7. Remoção de informações redundantes
-8. Formatação mais limpa e scannable
